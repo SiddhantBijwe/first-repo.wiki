@@ -20,7 +20,7 @@ Reporting to: Shridhar Karandikar, Founder
 
 **Theme: Technical Setup & Core Concepts**
 
-### Week 1 · Environment & Git
+### [[Week 1]] · Environment & Git
 - Set up Python dev environment (Conda / venv)
 - Install OpenCV, TensorFlow, Jupyter
 - Git basics: clone, commit, push, branching
