@@ -134,5 +134,3 @@ Reporting to: Shridhar Karandikar, Founder
 - Letter of Recommendation (based on performance)
 
 ---
-
-*PragyaWorks · "In Pursuit of Simplicity and Relevance"*
