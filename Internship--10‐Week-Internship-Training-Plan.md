@@ -23,7 +23,7 @@ Reporting to: Shridhar Karandikar, Founder
 ### [[Week 1]] · Environment & Git
 - Set up Python dev environment (Conda / venv)
 - Install OpenCV, TensorFlow, Jupyter
-- Git basics: clone, commit, push, branching
+- Git basics: clone, commit, push, branching : https://www.udemy.com/course/github-actions-the-complete-guide/
 - Submit: `setup_verified.md` — screenshot + notes
 - VS Code  : https://www.udemy.com/course/mastering-visual-studio-code/
 - Open CV : https://www.udemy.com/course/computer-vision-course-on-opencv/
