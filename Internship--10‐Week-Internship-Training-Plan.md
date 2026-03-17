@@ -26,12 +26,12 @@ Reporting to: Shridhar Karandikar, Founder
 - Git basics: clone, commit, push, branching
 - Submit: `setup_verified.md` — screenshot + notes
 
-### Week 2 · OpenCV Fundamentals
+### [[Week 2]] · OpenCV Fundamentals
 - Filtering, Thresholding, Contours
 - TensorFlow intro: Tensors, Layers, Neural Network architecture
 - Complete 2 mini-exercises (one OpenCV, one TF)
 
-**Milestone 1 ✅** Dev environment ready. Git workflow established. Mini-exercises submitted via PR.
+**[[Milestone 1 ✅]]** Dev environment ready. Git workflow established. Mini-exercises submitted via PR.
 
 ---
 
@@ -39,12 +39,12 @@ Reporting to: Shridhar Karandikar, Founder
 
 **Theme: Preprocessing Clinical Images**
 
-### Week 3 · Anatomical Image Cleaning
+### [[Week 3]] · Anatomical Image Cleaning
 - Apply OpenCV to normalize Wrist, Hip, Shoulder images
 - Noise reduction techniques on clinical datasets
 - Script: `preprocess.py` — batch normalization
 
-### Week 4 · ROI & Edge Detection
+### [[Week 4]] · ROI & Edge Detection
 - Region of Interest (ROI) extraction scripts
 - Edge detection on anatomical samples
 - Document approach in `image_processing_notes.md`
@@ -57,17 +57,17 @@ Reporting to: Shridhar Karandikar, Founder
 
 **Theme: CNN Design & Training**
 
-### Week 5 · CNN Architecture Design
+### [[Week 5]] · CNN Architecture Design
 - Design CNN architecture for joint classification in TensorFlow
 - Review reference papers / architecture choices
 - Draft: `model_design_doc.md`
 
-### Week 6 · Dataset Augmentation & Training
+### [[Week 6]] · Dataset Augmentation & Training
 - Implement augmentation (flip, rotate, crop)
 - Train model on anatomical samples
 - Log: training runs, loss curves
 
-### Week 7 · Hyperparameter Tuning
+### [[Week 7]] · Hyperparameter Tuning
 - Experiment with learning rate, batch size, dropout
 - Track experiments (Weights & Biases or CSV log)
 - Submit: best model checkpoint + metrics report
@@ -80,7 +80,7 @@ Reporting to: Shridhar Karandikar, Founder
 
 **Theme: Team Workflows & Documentation**
 
-### Week 8 · Agile + GitHub Collaboration
+### [[Week 8]] · Agile + GitHub Collaboration
 - Attend Scrum ceremonies: standup, sprint planning, retrospective
 - Raise and review Pull Requests with team
 - Write / update: architecture decision record (ADR) or setup guide
@@ -93,12 +93,12 @@ Reporting to: Shridhar Karandikar, Founder
 
 **Theme: End-to-End Pipeline & Demo**
 
-### Week 9 · ML Pipeline Integration
+### [[Week 9]] · ML Pipeline Integration
 - Build end-to-end pipeline: input image → preprocessing → model → output
 - Test with unseen samples
 - Fix edge cases, handle errors
 
-### Week 10 · Validation & Demo Prep
+### [[Week 10]] · Validation & Demo Prep
 - Measure accuracy, precision, recall on test set
 - Prepare demo for stakeholders (slides or Jupyter notebook)
 - Submit final project report
