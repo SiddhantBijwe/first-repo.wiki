@@ -25,6 +25,9 @@ Reporting to: Shridhar Karandikar, Founder
 - Install OpenCV, TensorFlow, Jupyter
 - Git basics: clone, commit, push, branching
 - Submit: `setup_verified.md` — screenshot + notes
+- VS Code  : https://www.udemy.com/course/mastering-visual-studio-code/
+- Open CV : https://www.udemy.com/course/computer-vision-course-on-opencv/
+- TensorFlow : https://www.udemy.com/course/tensorflow-developer-certificate-machine-learning-zero-to-mastery/
 
 ### [[Week 2]] · OpenCV Fundamentals
 - Filtering, Thresholding, Contours
