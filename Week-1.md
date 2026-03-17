@@ -2,6 +2,7 @@ Week 1 plan
 
 
 |Date | Day | Planned Tasks | Actual Tasks | Notes for final submission|
+| --- | --- |--- |--- |--- |
 |16-Mar-2026 | Monday | 1. Task  |   |   |
 |17-Mar-2026 | Tuesday | 1. Task  |   |   |
 |18-Mar-2026 | Wednesday | 1. Task  |   |   |
